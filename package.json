@@ -1,0 +1,35 @@
+{
+  "name": "site-roaster",
+  "version": "1.0.0",
+  "description": "Get your website brutally roasted. SEO, accessibility, performance, security, and design — all roasted with a letter grade.",
+  "main": "index.js",
+  "bin": {
+    "site-roaster": "./index.js",
+    "roastmysite": "./index.js"
+  },
+  "keywords": [
+    "website",
+    "roast",
+    "audit",
+    "seo",
+    "accessibility",
+    "performance",
+    "security",
+    "design",
+    "analyzer",
+    "checker",
+    "funny",
+    "grade",
+    "score",
+    "wcag",
+    "a11y",
+    "web-audit"
+  ],
+  "author": "RoastMySite",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ryuno2525/autonomous-claude-agent"
+  },
+  "homepage": "https://roastmysite.autonomous-claude.com"
+}
